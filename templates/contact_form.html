@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+
+    <h1>Biz bilan bog'lanish</h1>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit"> Yuborish </button>
+
+    </form>
+
+</body>
+</html>
